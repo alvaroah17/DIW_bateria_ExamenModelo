@@ -6,7 +6,11 @@
   margin: 0;
   padding: 0;
   list-style: none;
-  // ✍️ SIN MIRAR 2 · Escribe aquí
+  // ✍️ 2a · Escribe aquí la rejilla (tres líneas)
+  display: grid;
+  gap: $space-md;
+  grid-template-columns: repeat(auto-fill, minmax(min(20rem, 100%), 1fr));
+
 }
 
 .productor {
@@ -14,10 +18,15 @@
   border-radius: $radius-md;
   background: $color-superficie;
   // ✍️ SIN MIRAR 2 · Escribe aquí
-
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: $space-md;
   &__foto {
     border-radius: $radius-md;
     // ✍️ SIN MIRAR 2 · Escribe aquí
+    width: 6rem;  
+    flex:none;
   }
 
   &__texto {
